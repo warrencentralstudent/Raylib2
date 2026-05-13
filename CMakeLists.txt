@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.26)
-project(DungeonScreen)
+project(Raylib2)
 
 set(CMAKE_CXX_STANDARD 20)
 
@@ -12,5 +12,5 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(raylib)
 
-add_executable(DungeonScreen main.cpp)
-target_link_libraries(DungeonScreen raylib)
+add_executable(Raylib2 main.cpp)
+target_link_libraries(Raylib2 raylib)
